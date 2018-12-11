@@ -1,1 +1,1 @@
-Welcome to the elastalert wiki!
+Welcome to the elastalert wiki!!
